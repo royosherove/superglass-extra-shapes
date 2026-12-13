@@ -1,0 +1,19 @@
+{
+  "name": "Tree",
+  "hint": "A tree: it shades what grows under it",
+  "group": "Architecture",
+  "kind": "cloud",
+  "style": {
+    "fill": "#4c9a2a"
+  },
+  "size": {
+    "width": 150,
+    "depth": 150,
+    "height": 60
+  },
+  "words": "garden fruit apple shade orchard crown",
+  "run": {
+    "role": "none"
+  },
+  "order": 70
+}

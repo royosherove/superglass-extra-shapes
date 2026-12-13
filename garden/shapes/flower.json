@@ -1,0 +1,19 @@
+{
+  "name": "Flower",
+  "hint": "Flowers, for you and for the bees",
+  "group": "Architecture",
+  "kind": "ellipse",
+  "style": {
+    "fill": "#ffffff"
+  },
+  "size": {
+    "width": 60,
+    "depth": 60,
+    "height": 10
+  },
+  "words": "garden bloom blossom petal bee annual perennial",
+  "run": {
+    "role": "none"
+  },
+  "order": 50
+}

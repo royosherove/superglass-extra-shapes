@@ -1,0 +1,19 @@
+{
+  "name": "Water butt",
+  "hint": "Rain kept for dry weeks",
+  "group": "Architecture",
+  "kind": "cylinder",
+  "style": {
+    "fill": "#4c9a2a"
+  },
+  "size": {
+    "width": 60,
+    "depth": 60,
+    "height": 70
+  },
+  "words": "garden rain barrel tank water store",
+  "run": {
+    "role": "none"
+  },
+  "order": 110
+}

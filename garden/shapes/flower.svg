@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" data-height="10">
+  <circle cx="30" cy="15" r="11" fill="#ffffff" stroke="#1d1f24" stroke-width="2" data-role="body" data-raise="0"/>
+  <circle cx="44.27" cy="25.36" r="11" fill="#ffffff" stroke="#1d1f24" stroke-width="2" data-role="body" data-raise="0"/>
+  <circle cx="38.82" cy="42.14" r="11" fill="#ffffff" stroke="#1d1f24" stroke-width="2" data-role="body" data-raise="0"/>
+  <circle cx="21.18" cy="42.14" r="11" fill="#ffffff" stroke="#1d1f24" stroke-width="2" data-role="body" data-raise="0"/>
+  <circle cx="15.73" cy="25.36" r="11" fill="#ffffff" stroke="#1d1f24" stroke-width="2" data-role="body" data-raise="0"/>
+  <circle cx="30" cy="30" r="9" fill="#4c9a2a" stroke="#1d1f24" stroke-width="2" data-raise="2"/>
+</svg>

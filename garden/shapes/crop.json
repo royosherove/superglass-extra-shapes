@@ -1,0 +1,19 @@
+{
+  "name": "Crop",
+  "hint": "Vegetables in rows",
+  "group": "Architecture",
+  "kind": "roundedBox",
+  "style": {
+    "fill": "#ffffff"
+  },
+  "size": {
+    "width": 100,
+    "depth": 70,
+    "height": 8
+  },
+  "words": "garden vegetable rows lettuce carrot bean harvest",
+  "run": {
+    "role": "none"
+  },
+  "order": 40
+}

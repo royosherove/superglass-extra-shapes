@@ -1,0 +1,19 @@
+{
+  "name": "Shrub",
+  "hint": "A bush: berries, or a hedge",
+  "group": "Architecture",
+  "kind": "cloud",
+  "style": {
+    "fill": "#4c9a2a"
+  },
+  "size": {
+    "width": 90,
+    "depth": 80,
+    "height": 24
+  },
+  "words": "garden bush hedge berry currant",
+  "run": {
+    "role": "none"
+  },
+  "order": 80
+}

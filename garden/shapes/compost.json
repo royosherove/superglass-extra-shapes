@@ -1,0 +1,19 @@
+{
+  "name": "Compost",
+  "hint": "What the garden gives back to the soil",
+  "group": "Architecture",
+  "kind": "box",
+  "style": {
+    "fill": "#4c9a2a"
+  },
+  "size": {
+    "width": 90,
+    "depth": 90,
+    "height": 30
+  },
+  "words": "garden heap bin mulch leaves waste soil",
+  "run": {
+    "role": "none"
+  },
+  "order": 100
+}

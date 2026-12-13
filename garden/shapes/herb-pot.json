@@ -1,0 +1,19 @@
+{
+  "name": "Herb pot",
+  "hint": "Herbs in a pot, by the kitchen door",
+  "group": "Architecture",
+  "kind": "ellipse",
+  "style": {
+    "fill": "#ffffff"
+  },
+  "size": {
+    "width": 56,
+    "depth": 56,
+    "height": 16
+  },
+  "words": "garden herbs pot planter basil mint thyme container",
+  "run": {
+    "role": "none"
+  },
+  "order": 90
+}

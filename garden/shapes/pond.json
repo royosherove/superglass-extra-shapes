@@ -1,0 +1,20 @@
+{
+  "name": "Pond",
+  "hint": "Still water for frogs and birds",
+  "group": "Architecture",
+  "kind": "ellipse",
+  "style": {
+    "fill": "#ffffff",
+    "strokeWidth": 3
+  },
+  "size": {
+    "width": 180,
+    "depth": 110,
+    "height": 4
+  },
+  "words": "garden water pool frog wildlife",
+  "run": {
+    "role": "none"
+  },
+  "order": 120
+}

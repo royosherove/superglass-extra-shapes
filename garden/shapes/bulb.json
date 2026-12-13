@@ -1,0 +1,19 @@
+{
+  "name": "Bulb",
+  "hint": "A bulb in the soil: planted in autumn, in flower in spring",
+  "group": "Architecture",
+  "kind": "ellipse",
+  "style": {
+    "fill": "#ffffff"
+  },
+  "size": {
+    "width": 44,
+    "depth": 56,
+    "height": 8
+  },
+  "words": "garden tulip daffodil onion garlic spring",
+  "run": {
+    "role": "none"
+  },
+  "order": 60
+}

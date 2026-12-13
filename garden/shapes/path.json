@@ -1,0 +1,20 @@
+{
+  "name": "Garden path",
+  "hint": "Where you walk between the beds",
+  "group": "Architecture",
+  "kind": "box",
+  "style": {
+    "fill": "#ffffff",
+    "strokeWidth": 3
+  },
+  "size": {
+    "width": 220,
+    "depth": 30,
+    "height": 2
+  },
+  "words": "garden walk way paving stepping stones",
+  "run": {
+    "role": "none"
+  },
+  "order": 30
+}
