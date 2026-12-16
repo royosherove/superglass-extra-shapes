@@ -14,6 +14,17 @@ on your own computer. Install a pack, or use this repository as a template to pu
 
 ## Install a pack
 
+While Superglass (0.4.0 and newer) is running, type in a terminal:
+
+```bash
+superglass pack install royosherove/superglass-extra-shapes/er
+```
+
+It shows the pack and asks before it installs it. For another pack, type its folder from the table in place
+of `er`. In the app, open **Settings > Icon packs**, press **Install from an address** and paste the same
+address.
+
+With an older Superglass, install the pack by hand.
 Superglass makes the folder `superglass-diagrams/packs` in your home folder the first time it starts.
 Copy a pack's folder into it:
 
@@ -52,7 +63,7 @@ An agent can do every step from a terminal. "Check a pack" says how `--json` tel
 5. Check the pack: `superglass pack check my-pack`. Fix what it reports until the last line is
    `Superglass takes this pack.` and no line says `Left out:`.
 6. Write the pack's README: `superglass pack check my-pack --page > my-pack/README.md`
-7. Make the top `README.md` yours: change the title, the first two sentences, the table, the two commands
+7. Make the top `README.md` yours: change the title, the first two sentences, the table, the three commands
    under "Install a pack" and the "License" section. Replace "Make your own packs" and "Pack format" with a
    link to the README of `royosherove/superglass-extra-shapes`. In `LICENSE`, add a copyright line with your
    name above the first one.
