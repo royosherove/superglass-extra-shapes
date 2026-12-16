@@ -10,9 +10,13 @@
 
 > Lay each member inside its class, under the name. Implements is a dashed arrow with the word on it; has is a plain line with the word. A message is a solid arrow, its reply a dashed one.
 
-The pack says its author is "Superglass", its version is "1.0.0", its license is "MIT".
+Author: "Superglass". Version: "1.0.0". License: "MIT".
 
 17 shapes.
+
+## Install
+
+To install this pack, type `superglass pack install` and then the path of this folder in a terminal. Start the path with ./, / or ~. For a pack on GitHub, type its address in place of the path: owner/repo/folder.
 
 ## Shapes
 

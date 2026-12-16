@@ -10,9 +10,13 @@
 
 > An order ticket leads to the prep board, then to a stove, an oven or a grill, then to the pass, and the pass leads to a table. Stations stand in a kitchen line.
 
-The pack says its author is "Superglass", its version is "1.0.0", its license is "MIT".
+Author: "Superglass". Version: "1.0.0". License: "MIT".
 
 8 shapes.
+
+## Install
+
+To install this pack, type `superglass pack install` and then the path of this folder in a terminal. Start the path with ./, / or ~. For a pack on GitHub, type its address in place of the path: owner/repo/folder.
 
 ## Shapes
 

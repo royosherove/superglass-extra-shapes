@@ -29,8 +29,8 @@ path of your `packs` folder. An older Superglass (0.2.0) notes there that it ign
 ## Use a pack
 
 In a diagram, press `/` and type a shape's name. Its row also says the pack's name. Each pack's README lists
-its shapes. A pack's icons are in **Insert > My shapes**. You place shapes and icons in the app: the
-command line and the MCP server do not place them.
+its shapes and its icons and says how to install the pack. A pack's icons are in **Insert > My shapes**.
+You place shapes and icons in the app: the command line and the MCP server do not place them.
 
 ## Make your own packs
 

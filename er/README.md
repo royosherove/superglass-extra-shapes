@@ -10,9 +10,13 @@
 
 > Each of the two lines of a relationship says how many: 1, N, 0..1. Two tables joined with no diamond? Write both ends in the one label: 1 : N. The marks for one and many are pictures: a mark does not follow its line when a shape moves.
 
-The pack says its author is "Superglass", its version is "1.0.0", its license is "MIT".
+Author: "Superglass". Version: "1.0.0". License: "MIT".
 
-11 shapes and 5 pictures.
+11 shapes and 5 icons.
+
+## Install
+
+To install this pack, type `superglass pack install` and then the path of this folder in a terminal. Start the path with ./, / or ~. For a pack on GitHub, type its address in place of the path: owner/repo/folder.
 
 ## Shapes
 
@@ -29,3 +33,9 @@ The pack says its author is "Superglass", its version is "1.0.0", its license is
 | Identifying relationship | identifying-relationship | The relationship that ties a weak entity to its owner | Its own picture |
 | Table | table | An entity as a database table: lay its columns inside it, under its name | An outline |
 | Column | column | One column of a table: its name, its type, and PK or FK where it is a key | An outline |
+
+## Icons
+
+Place an icon on a diagram with Insert > My shapes.
+
+> many, one, one-or-many, zero-or-many, zero-or-one
