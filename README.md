@@ -21,8 +21,8 @@ superglass pack install royosherove/superglass-extra-shapes/er
 ```
 
 It shows the pack and asks before it installs it. For another pack, type its folder from the table in place
-of `er`. In the app, open **Settings > Icon packs**, press **Install from an address** and paste the same
-address.
+of `er`. In the app, open **Settings > Packs** (**Icon packs** before 0.8.0), press
+**Install from an address** and paste the same address.
 
 With an older Superglass, install the pack by hand.
 Superglass makes the folder `superglass-diagrams/packs` in your home folder the first time it starts.
@@ -33,7 +33,7 @@ git clone https://github.com/royosherove/superglass-extra-shapes.git
 cp -r superglass-extra-shapes/er ~/superglass-diagrams/packs/
 ```
 
-Reload Superglass in your browser. **Settings > Icon packs** lists the pack under "Your packs", below the
+Reload Superglass in your browser. **Settings > Packs** lists the pack under "Your packs", below the
 path of your `packs` folder. An older Superglass (0.2.0) notes there that it ignored `author`, `license` and
 `samples`. That is fine: the pack works.
 
