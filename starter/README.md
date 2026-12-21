@@ -1,6 +1,6 @@
 # Starter
 
-> A small pack to copy: one shape with a picture, one plain shape and one icon.
+> A small pack to copy. Its icon set draws cream tiles with purple lines; some groups have an outline of their own.
 
 ## When to use it
 
@@ -12,7 +12,7 @@
 
 Author: "Superglass". Version: "1.0.0". License: "MIT".
 
-2 shapes and 1 icon.
+2 shapes, 1 icon and an icon set.
 
 ## Install
 
@@ -30,3 +30,9 @@ To install this pack, type `superglass pack install` and then the path of this f
 Place an icon on a diagram with Insert > My shapes.
 
 > star
+
+## Icon set
+
+A new look for the shapes that Superglass already has. It has no pictures of its own: its grammar draws every picture. It changes no drawing until you choose it.
+
+After you install this pack, the set has a row with the pack's name wherever an icon set is chosen: More > Icon set in the simple UI, Library > Icon set in the advanced UI. A script or an agent chooses it with the operation `setSettings` and `"shapeTheme": "x-starter"`.

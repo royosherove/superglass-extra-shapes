@@ -37,11 +37,21 @@ Reload Superglass in your browser. **Settings > Packs** lists the pack under "Yo
 path of your `packs` folder. An older Superglass (0.2.0) notes there that it ignored `author`, `license` and
 `samples`. That is fine: the pack works.
 
+A pack can also bring an icon set: a new look for the shapes that Superglass already has (0.8.0 and newer).
+A Superglass before 0.8.0 takes the shapes and the icons of such a pack and says that it left the icon set
+out. That is fine too.
+
 ## Use a pack
 
 In a diagram, press `/` and type a shape's name. Its row also says the pack's name. Each pack's README lists
-its shapes and its icons and says how to install the pack. A pack's icons are in **Insert > My shapes**.
+its shapes and its icons, says what its icon set holds if the pack brings one, and says how to install the
+pack. A pack's icons are in **Insert > My shapes**.
 You place shapes and icons in the app: the command line and the MCP server do not place them.
+
+A pack's icon set adds no shape and changes no diagram until you choose it. It has a row with the pack's
+name wherever you choose an icon set: in the Library, the Design tab, the **View** menu and the list of
+commands. A script or an agent chooses it with the operation `setSettings` and `"shapeTheme": "x-<folder>"`,
+such as `x-starter`.
 
 ## Make your own packs
 
@@ -59,9 +69,12 @@ An agent can do every step from a terminal. "Check a pack" says how `--json` tel
 3. In `my-pack/superglass-pack.json`, change every text to yours and name your own shapes in `samples`.
 4. In `my-pack/shapes/`, replace the starter's files with yours: a `.json` file for each shape, and a `.svg`
    file with the same name if the shape has its own picture. Put your icons in `my-pack/icons/` in place of
-   `star.svg`, or delete `icons` and its entry in `brings`.
+   `star.svg`, or delete `icons` and its entry in `brings`. Delete `iconSet` and its entry in `brings` too,
+   unless your pack brings a look of its own: then write your own colours and frames in
+   `my-pack/iconSet/grammar.json`.
 5. Check the pack: `superglass pack check my-pack`. Fix what it reports until the last line is
-   `Superglass takes this pack.` and no line says `Left out:`.
+   `Superglass takes this pack.` and no line says `Left out:`. With a Superglass before 0.8.0, the lines
+   `Left out:` that name the icon set stay: that is fine.
 6. Write the pack's README: `superglass pack check my-pack --page > my-pack/README.md`
 7. Make the top `README.md` yours: change the title, the first two sentences, the table, the three commands
    under "Install a pack" and the "License" section. Replace "Make your own packs" and "Pack format" with a
@@ -74,33 +87,36 @@ An agent can do every step from a terminal. "Check a pack" says how `--json` tel
 A pack is a folder of data. Superglass runs nothing from it.
 
 ```
-my-pack/                 the pack's id: lower-case letters, digits and hyphens (not first), 30 at most
-  superglass-pack.json   what the pack is
-  shapes/<id>.json       a shape; <id> is written like the pack's id, 80 at most
-  shapes/<id>.svg        optional: that shape's own picture
-  icons/<name>.svg       optional: an icon to place by itself; <name> is what people see, 80 at most
-  README.md              optional: written by `pack check --page`
+my-pack/                     the pack's id: lower-case letters, digits and hyphens (not first), 30 at most
+  superglass-pack.json       what the pack is
+  shapes/<id>.json           a shape; <id> is written like the pack's id, 80 at most
+  shapes/<id>.svg            optional: that shape's own picture
+  icons/<name>.svg           optional: an icon to place by itself; <name> is what people see, 80 at most
+  iconSet/grammar.json       optional: an icon set, drawn from colours and frames (0.8.0 and newer)
+  iconSet/<concept id>.svg   optional: the icon set's own picture of one shape (0.8.0 and newer)
+  README.md                  optional: written by `pack check --page`
 ```
 
 A saved diagram keeps a shape as `x-<folder>.<id>`, such as `x-my-pack.flag`. A pack holds up to 200 shapes
 and 2,000 icons. A `.svg` file is 200,000 bytes at most, a shape's `.json` file 8,000. Each text is one line.
-A text over its limit is cut, and the check says so only for `words`.
+A text over its limit is cut, and the check says so only for `words`. A pack brings one icon set at most, and
+`iconSet/grammar.json` is 8,000 bytes at most.
 
 ### superglass-pack.json
 
 ```json
 { "format": "superglass-pack", "version": 1, "name": "Starter",
-  "about": "A small pack to copy: one shape with a picture, one plain shape and one icon.",
+  "about": "A small pack to copy. Its icon set draws cream tiles with purple lines; some groups have an outline of their own.",
   "use": "When you start a pack of your own: copy this folder and change every file.",
   "together": "A flag marks a place. A step is one thing to do on the way there.",
   "release": "1.0.0", "author": "Superglass", "license": "MIT", "samples": ["flag", "step"],
-  "brings": { "shapes": { "contract": 1 }, "icons": { "contract": 1 } } }
+  "brings": { "shapes": { "contract": 1 }, "icons": { "contract": 1 }, "iconSet": { "contract": 1 } } }
 ```
 
 | Field | Required | Value |
 | --- | --- | --- |
 | `format`, `version` | yes | `"superglass-pack"` and `1` |
-| `brings` | yes | `"shapes": { "contract": 1 }` for the folder `shapes`, `"icons": { "contract": 1 }` for the folder `icons`. A folder that is not named here is not read, and nothing says so |
+| `brings` | yes | `"shapes": { "contract": 1 }` for the folder `shapes`, `"icons": { "contract": 1 }` for the folder `icons`, `"iconSet": { "contract": 1 }` for the folder `iconSet` (0.8.0 and newer). A folder that is not named here is not read, and nothing says so |
 | `name`, `about`, `use`, `together` | no | The pack's name (40 characters at most), what it is (120), when to use it (160), how its shapes go together (240) |
 | `release`, `author`, `license` | no | Your version of the pack (20), who made it (60), its license, such as `MIT` (40) |
 | `samples` | no | Up to 6 ids of the pack's shapes: the ones the check lists as `Samples` |
@@ -156,6 +172,32 @@ More that a file can say: [A pack of shapes](https://github.com/royosherove/supe
   with no `data-` attribute is also put on a plate. Icons follow the same rules. The check does not open
   `.svg` files: to see a picture, install the pack and place the shape.
 
+### An icon set: iconSet/grammar.json
+
+```json
+{
+  "paper": "#fff1c2",
+  "ink": "#5a2a82",
+  "pen": 3,
+  "corner": 12,
+  "frames": {
+    "Agents": "circle",
+    "Models": "cloud",
+    "Tools": "tab",
+    "Access and safety": "shield",
+    "else": "square"
+  },
+  "sign": "glyph"
+}
+```
+
+A grammar is a whole icon set in one file: from it Superglass draws each shape that it already has as a tile
+in the colour `paper`, with its lines and its sign in the colour `ink`. `frames` gives the shapes of a group
+their frame, by the group's name from the list above, and `else` is the frame of every other group. To draw
+one shape yourself, add `iconSet/<concept id>.svg`, named by the shape's id as `superglass catalogue` lists
+it. `superglass extension contract icons` lists every word that a grammar can say, with its values, and the
+rules for a picture of an icon set, which are stricter than those for a shape's picture.
+
 ### Check a pack
 
 - `superglass pack check my-pack` ends with exit code 0 when Superglass takes the pack. 1: the pack has a
@@ -163,8 +205,9 @@ More that a file can say: [A pack of shapes](https://github.com/royosherove/supe
 - A line `Left out:` names a file or a field that was skipped: a pack is ready at exit code 0 with no such
   line. A long list ends with `and 3 more.`: fix and check again.
 - `--json` prints the same as JSON: `taken`, `said` (notes about the folder) and `packs`, each with `id`,
-  `name`, `shapes` and `icons` (how many), `samples`, `left`, `notes`, `faults` and `taken`. Ready is
-  `taken: true` at the top with every `left` empty.
+  `name`, `shapes` and `icons` (how many), `iconSet` (what the set holds, in a sentence; not there without
+  a set), `samples`, `left`, `notes`, `faults` and `taken`. Ready is `taken: true` at the top with every
+  `left` empty.
 - `superglass pack check .` checks every pack of the repository, 20 at most. Every top folder whose name does
   not start with a dot is read as a pack: keep other folders out.
 

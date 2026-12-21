@@ -1,0 +1,14 @@
+{
+  "paper": "#fff1c2",
+  "ink": "#5a2a82",
+  "pen": 3,
+  "corner": 12,
+  "frames": {
+    "Agents": "circle",
+    "Models": "cloud",
+    "Tools": "tab",
+    "Access and safety": "shield",
+    "else": "square"
+  },
+  "sign": "glyph"
+}
