@@ -38,15 +38,15 @@ path of your `packs` folder. An older Superglass (0.2.0) notes there that it ign
 `samples`. That is fine: the pack works.
 
 A pack can also bring an icon set: a new look for the shapes that Superglass already has (0.8.0 and newer).
-A Superglass before 0.8.0 takes the shapes and the icons of such a pack and says that it left the icon set
-out. That is fine too.
+A Superglass before 0.8.0 takes the shapes and the pictures of such a pack and says that it left the icon
+set out. That is fine too.
 
 ## Use a pack
 
 In a diagram, press `/` and type a shape's name. Its row also says the pack's name. Each pack's README lists
-its shapes and its icons, says what its icon set holds if the pack brings one, and says how to install the
-pack. A pack's icons are in **Insert > My shapes**.
-You place shapes and icons in the app: the command line and the MCP server do not place them.
+its shapes and its pictures, says what its icon set holds if the pack brings one, and says how to install
+the pack. A pack's pictures are in **Insert > My shapes**.
+You place shapes and pictures in the app: the command line and the MCP server do not place them.
 
 A pack's icon set adds no shape and changes no diagram until you choose it. It has a row with the pack's
 name wherever you choose an icon set: in the Library, the Design tab, the **View** menu and the list of
@@ -68,10 +68,10 @@ An agent can do every step from a terminal. "Check a pack" says how `--json` tel
    delete `starter` and the packs you do not want.
 3. In `my-pack/superglass-pack.json`, change every text to yours and name your own shapes in `samples`.
 4. In `my-pack/shapes/`, replace the starter's files with yours: a `.json` file for each shape, and a `.svg`
-   file with the same name if the shape has its own picture. Put your icons in `my-pack/icons/` in place of
-   `star.svg`, or delete `icons` and its entry in `brings`. Delete `iconSet` and its entry in `brings` too,
-   unless your pack brings a look of its own: then write your own colours and frames in
-   `my-pack/iconSet/grammar.json`.
+   file with the same name if the shape has its own picture. Put pictures to place by themselves in
+   `my-pack/icons/` in place of `star.svg`, or delete `icons` and its entry in `brings`. Delete `iconSet` and
+   its entry in `brings` too, unless your pack brings a look of its own: then write your own colours and
+   frames in `my-pack/iconSet/grammar.json`.
 5. Check the pack: `superglass pack check my-pack`. Fix what it reports until the last line is
    `Superglass takes this pack.` and no line says `Left out:`. With a Superglass before 0.8.0, the lines
    `Left out:` that name the icon set stay: that is fine.
@@ -91,14 +91,14 @@ my-pack/                     the pack's id: lower-case letters, digits and hyphe
   superglass-pack.json       what the pack is
   shapes/<id>.json           a shape; <id> is written like the pack's id, 80 at most
   shapes/<id>.svg            optional: that shape's own picture
-  icons/<name>.svg           optional: an icon to place by itself; <name> is what people see, 80 at most
+  icons/<name>.svg           optional: a picture to place by itself; <name> is what people see, 80 at most
   iconSet/grammar.json       optional: an icon set, drawn from colours and frames (0.8.0 and newer)
   iconSet/<concept id>.svg   optional: the icon set's own picture of one shape (0.8.0 and newer)
   README.md                  optional: written by `pack check --page`
 ```
 
 A saved diagram keeps a shape as `x-<folder>.<id>`, such as `x-my-pack.flag`. A pack holds up to 200 shapes
-and 2,000 icons. A `.svg` file is 200,000 bytes at most, a shape's `.json` file 8,000. Each text is one line.
+and 2,000 pictures. A `.svg` file is 200,000 bytes at most, a shape's `.json` file 8,000. Each text is one line.
 A text over its limit is cut, and the check says so only for `words`. A pack brings one icon set at most, and
 `iconSet/grammar.json` is 8,000 bytes at most.
 
@@ -169,8 +169,8 @@ More that a file can say: [A pack of shapes](https://github.com/royosherove/supe
   Superglass draws the shape from them until it has read the picture.
 - A file in another form, such as an export from a drawing tool, is redrawn to fit this one: its text and
   images are dropped, and line art is put on a plate that takes the shape's colour. A picture of lines alone
-  with no `data-` attribute is also put on a plate. Icons follow the same rules. The check does not open
-  `.svg` files: to see a picture, install the pack and place the shape.
+  with no `data-` attribute is also put on a plate. The pictures in `icons/` follow the same rules. The check does
+  not open `.svg` files: to see a picture, install the pack and place the shape.
 
 ### An icon set: iconSet/grammar.json
 

@@ -12,7 +12,7 @@
 
 Author: "Superglass". Version: "1.0.0". License: "MIT".
 
-11 shapes and 5 icons.
+11 shapes and 5 pictures.
 
 ## Install
 
@@ -34,8 +34,8 @@ To install this pack, type `superglass pack install` and then the path of this f
 | Table | table | An entity as a database table: lay its columns inside it, under its name | An outline |
 | Column | column | One column of a table: its name, its type, and PK or FK where it is a key | An outline |
 
-## Icons
+## Pictures
 
-Place an icon on a diagram with Insert > My shapes.
+Place a picture on a diagram with Insert > My shapes.
 
 > many, one, one-or-many, zero-or-many, zero-or-one

@@ -12,7 +12,7 @@
 
 Author: "Superglass". Version: "1.0.0". License: "MIT".
 
-2 shapes, 1 icon and an icon set.
+2 shapes, 1 picture and an icon set.
 
 ## Install
 
@@ -25,9 +25,9 @@ To install this pack, type `superglass pack install` and then the path of this f
 | Flag | flag | Marks a place to reach | Its own picture |
 | Step | step | One thing to do on the way | An outline |
 
-## Icons
+## Pictures
 
-Place an icon on a diagram with Insert > My shapes.
+Place a picture on a diagram with Insert > My shapes.
 
 > star
 
